@@ -18,7 +18,7 @@ import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
 import dev.marggx.mobheads.MobHeadConfig;
 import dev.marggx.mobheads.MobHeadsPlugin;
 import dev.marggx.mobheads.ValidHeads;
-import com.hypixel.hytale.server.npc.entities.NPCEntity;
+import com.hypixel.hytale.server.npc.components.NPCComponent;
 import org.joml.Vector3d;
 
 import javax.annotation.Nonnull;
@@ -32,7 +32,7 @@ public class MobHeadDropSystem extends DeathSystems.OnDeathSystem {
     @Override
     public Query<EntityStore> getQuery() {
         return Query.and(
-            NPCEntity.getComponentType(),
+            NPCComponent.getComponentType(),
             TransformComponent.getComponentType(),
             HeadRotation.getComponentType(),
             Query.not(Player.getComponentType())
@@ -48,7 +48,7 @@ public class MobHeadDropSystem extends DeathSystems.OnDeathSystem {
         ThreadLocalRandom random = ThreadLocalRandom.current();
         if (random.nextDouble() * 100.0 >= config.getDropChance()) return;
 
-        NPCEntity npcComponent = store.getComponent(ref, NPCEntity.getComponentType());
+        NPCComponent npcComponent = store.getComponent(ref, NPCComponent.getComponentType());
         if (npcComponent == null) return;
 
         String roleName = npcComponent.getRoleName();
