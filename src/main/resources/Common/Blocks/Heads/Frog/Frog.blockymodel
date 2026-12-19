@@ -164,8 +164,8 @@
               },
               "bottom": {
                 "offset": {
-                  "x": 0,
-                  "y": 53
+                  "x": 21,
+                  "y": 37
                 },
                 "mirror": {
                   "x": false,
@@ -208,8 +208,8 @@
               },
               "top": {
                 "offset": {
-                  "x": 24,
-                  "y": 37
+                  "x": 0,
+                  "y": 53
                 },
                 "mirror": {
                   "x": false,
@@ -380,8 +380,8 @@
               },
               "bottom": {
                 "offset": {
-                  "x": 44,
-                  "y": 75
+                  "x": 0,
+                  "y": 83
                 },
                 "mirror": {
                   "x": false,
@@ -403,7 +403,7 @@
               "left": {
                 "offset": {
                   "x": 45,
-                  "y": 27
+                  "y": 43
                 },
                 "mirror": {
                   "x": false,
@@ -414,7 +414,7 @@
               "right": {
                 "offset": {
                   "x": 45,
-                  "y": 27
+                  "y": 43
                 },
                 "mirror": {
                   "x": false,
@@ -424,8 +424,8 @@
               },
               "top": {
                 "offset": {
-                  "x": 0,
-                  "y": 83
+                  "x": 44,
+                  "y": 75
                 },
                 "mirror": {
                   "x": false,
@@ -485,8 +485,8 @@
           },
           "bottom": {
             "offset": {
-              "x": 0,
-              "y": 53
+              "x": 24,
+              "y": 37
             },
             "mirror": {
               "x": false,
@@ -508,7 +508,7 @@
           "left": {
             "offset": {
               "x": 21,
-              "y": 21
+              "y": 37
             },
             "mirror": {
               "x": false,
@@ -519,7 +519,7 @@
           "right": {
             "offset": {
               "x": 21,
-              "y": 37
+              "y": 53
             },
             "mirror": {
               "x": true,
@@ -529,7 +529,7 @@
           },
           "top": {
             "offset": {
-              "x": 45,
+              "x": 24,
               "y": 21
             },
             "mirror": {

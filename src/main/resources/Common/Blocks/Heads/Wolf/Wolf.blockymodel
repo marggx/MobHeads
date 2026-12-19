@@ -341,7 +341,7 @@
                 "textureLayout": {
                   "back": {
                     "offset": {
-                      "x": 45,
+                      "x": 30,
                       "y": 57
                     },
                     "mirror": {
@@ -352,7 +352,7 @@
                   },
                   "front": {
                     "offset": {
-                      "x": 15,
+                      "x": 30,
                       "y": 57
                     },
                     "mirror": {
@@ -402,8 +402,8 @@
             "textureLayout": {
               "back": {
                 "offset": {
-                  "x": 115,
-                  "y": 32
+                  "x": 0,
+                  "y": 57
                 },
                 "mirror": {
                   "x": false,
@@ -413,8 +413,8 @@
               },
               "front": {
                 "offset": {
-                  "x": 0,
-                  "y": 57
+                  "x": 115,
+                  "y": 32
                 },
                 "mirror": {
                   "x": false,
@@ -608,7 +608,7 @@
             "textureLayout": {
               "front": {
                 "offset": {
-                  "x": 121,
+                  "x": 103,
                   "y": 57
                 },
                 "mirror": {
@@ -662,7 +662,7 @@
             "textureLayout": {
               "front": {
                 "offset": {
-                  "x": 121,
+                  "x": 103,
                   "y": 57
                 },
                 "mirror": {
@@ -719,7 +719,7 @@
                 "textureLayout": {
                   "back": {
                     "offset": {
-                      "x": 45,
+                      "x": 30,
                       "y": 57
                     },
                     "mirror": {
@@ -730,7 +730,7 @@
                   },
                   "front": {
                     "offset": {
-                      "x": 15,
+                      "x": 30,
                       "y": 57
                     },
                     "mirror": {
@@ -780,8 +780,8 @@
             "textureLayout": {
               "back": {
                 "offset": {
-                  "x": 115,
-                  "y": 32
+                  "x": 0,
+                  "y": 57
                 },
                 "mirror": {
                   "x": false,
@@ -791,8 +791,8 @@
               },
               "front": {
                 "offset": {
-                  "x": 0,
-                  "y": 57
+                  "x": 115,
+                  "y": 32
                 },
                 "mirror": {
                   "x": false,
@@ -975,7 +975,7 @@
               },
               "front": {
                 "offset": {
-                  "x": 103,
+                  "x": 115,
                   "y": 57
                 },
                 "mirror": {
@@ -1058,7 +1058,7 @@
         "textureLayout": {
           "back": {
             "offset": {
-              "x": 60,
+              "x": 35,
               "y": 0
             },
             "mirror": {
@@ -1069,8 +1069,8 @@
           },
           "bottom": {
             "offset": {
-              "x": 0,
-              "y": 32
+              "x": 95,
+              "y": 0
             },
             "mirror": {
               "x": false,
@@ -1080,7 +1080,7 @@
           },
           "front": {
             "offset": {
-              "x": 25,
+              "x": 0,
               "y": 0
             },
             "mirror": {
@@ -1091,7 +1091,7 @@
           },
           "left": {
             "offset": {
-              "x": 25,
+              "x": 95,
               "y": 0
             },
             "mirror": {
@@ -1102,7 +1102,7 @@
           },
           "right": {
             "offset": {
-              "x": 0,
+              "x": 70,
               "y": 0
             },
             "mirror": {
@@ -1113,8 +1113,8 @@
           },
           "top": {
             "offset": {
-              "x": 95,
-              "y": 0
+              "x": 0,
+              "y": 32
             },
             "mirror": {
               "x": false,

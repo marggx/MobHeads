@@ -49,7 +49,7 @@
                 "textureLayout": {
                   "front": {
                     "offset": {
-                      "x": 38,
+                      "x": 92,
                       "y": 65
                     },
                     "mirror": {
@@ -60,7 +60,7 @@
                   },
                   "left": {
                     "offset": {
-                      "x": 114,
+                      "x": 52,
                       "y": 65
                     },
                     "mirror": {
@@ -71,7 +71,7 @@
                   },
                   "right": {
                     "offset": {
-                      "x": 100,
+                      "x": 38,
                       "y": 65
                     },
                     "mirror": {
@@ -124,7 +124,7 @@
                 "textureLayout": {
                   "back": {
                     "offset": {
-                      "x": 60,
+                      "x": 78,
                       "y": 60
                     },
                     "mirror": {
@@ -146,7 +146,7 @@
                   },
                   "front": {
                     "offset": {
-                      "x": 86,
+                      "x": 52,
                       "y": 60
                     },
                     "mirror": {
@@ -157,7 +157,7 @@
                   },
                   "left": {
                     "offset": {
-                      "x": 86,
+                      "x": 78,
                       "y": 60
                     },
                     "mirror": {
@@ -168,7 +168,7 @@
                   },
                   "right": {
                     "offset": {
-                      "x": 74,
+                      "x": 66,
                       "y": 60
                     },
                     "mirror": {
@@ -251,7 +251,7 @@
               },
               "front": {
                 "offset": {
-                  "x": 26,
+                  "x": 9,
                   "y": 51
                 },
                 "mirror": {
@@ -262,7 +262,7 @@
               },
               "left": {
                 "offset": {
-                  "x": 26,
+                  "x": 50,
                   "y": 51
                 },
                 "mirror": {
@@ -273,7 +273,7 @@
               },
               "right": {
                 "offset": {
-                  "x": 9,
+                  "x": 33,
                   "y": 51
                 },
                 "mirror": {
@@ -337,8 +337,8 @@
             "textureLayout": {
               "back": {
                 "offset": {
-                  "x": 16,
-                  "y": 60
+                  "x": 74,
+                  "y": 51
                 },
                 "mirror": {
                   "x": false,
@@ -348,8 +348,8 @@
               },
               "front": {
                 "offset": {
-                  "x": 90,
-                  "y": 51
+                  "x": 0,
+                  "y": 60
                 },
                 "mirror": {
                   "x": false,
@@ -359,8 +359,8 @@
               },
               "left": {
                 "offset": {
-                  "x": 16,
-                  "y": 60
+                  "x": 112,
+                  "y": 51
                 },
                 "mirror": {
                   "x": true,
@@ -370,8 +370,8 @@
               },
               "right": {
                 "offset": {
-                  "x": 74,
-                  "y": 51
+                  "x": 22,
+                  "y": 60
                 },
                 "mirror": {
                   "x": false,
@@ -539,8 +539,8 @@
         "textureLayout": {
           "back": {
             "offset": {
-              "x": 0,
-              "y": 28
+              "x": 88,
+              "y": 0
             },
             "mirror": {
               "x": false,
@@ -561,8 +561,8 @@
           },
           "front": {
             "offset": {
-              "x": 88,
-              "y": 0
+              "x": 0,
+              "y": 28
             },
             "mirror": {
               "x": false,

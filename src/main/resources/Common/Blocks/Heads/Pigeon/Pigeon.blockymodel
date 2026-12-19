@@ -617,7 +617,7 @@
           "back": {
             "offset": {
               "x": 0,
-              "y": 0
+              "y": 12
             },
             "mirror": {
               "x": false,
@@ -638,8 +638,8 @@
           },
           "front": {
             "offset": {
-              "x": 0,
-              "y": 12
+              "x": 11,
+              "y": 0
             },
             "mirror": {
               "x": false,
@@ -649,7 +649,7 @@
           },
           "left": {
             "offset": {
-              "x": 12,
+              "x": 0,
               "y": 0
             },
             "mirror": {
@@ -660,7 +660,7 @@
           },
           "right": {
             "offset": {
-              "x": 23,
+              "x": 11,
               "y": 0
             },
             "mirror": {

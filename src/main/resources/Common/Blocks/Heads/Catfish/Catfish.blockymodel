@@ -317,7 +317,7 @@
             "textureLayout": {
               "back": {
                 "offset": {
-                  "x": 24,
+                  "x": 10,
                   "y": 18
                 },
                 "mirror": {
@@ -328,7 +328,7 @@
               },
               "bottom": {
                 "offset": {
-                  "x": 17,
+                  "x": 25,
                   "y": 18
                 },
                 "mirror": {
@@ -339,7 +339,7 @@
               },
               "front": {
                 "offset": {
-                  "x": 24,
+                  "x": 10,
                   "y": 18
                 },
                 "mirror": {
@@ -372,7 +372,7 @@
               },
               "top": {
                 "offset": {
-                  "x": 10,
+                  "x": 18,
                   "y": 18
                 },
                 "mirror": {
